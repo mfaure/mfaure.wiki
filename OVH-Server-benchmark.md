@@ -114,4 +114,20 @@ FSYNCS/SECOND:     544.53
 DNS EXT:           36.42 ms
 DNS INT:           1.46 ms (ip-188-165-253.eu)
 ```
+# Proxmox12
 
+- ovh: SP-64 (2015)
+- CPU: [Intel Xeon E5-1620v2](http://ark.intel.com/products/75779/Intel-Xeon-Processor-E5-1620-v2-10M-Cache-3_70-GHz)
+- RAM: 64 Go DDR3 ECC 1600MHz
+- Hard disk: 3x 2To SATA3 6Gbps MegaRAID LSI 9271-4i Cachevault 1 Go
+
+```
+CPU BOGOMIPS:      59197.92
+REGEX/SECOND:      1748828
+HD SIZE:           19.38 GB (/dev/sda2)
+BUFFERED READS:    259.98 MB/sec
+AVERAGE SEEK TIME: 6.52 ms
+FSYNCS/SECOND:     5687.96
+DNS EXT:           24.84 ms
+DNS INT:           3.42 ms (tanaguru.com)
+```
