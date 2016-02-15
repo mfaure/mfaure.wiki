@@ -27,3 +27,10 @@ git push --delete origin <tagname>
 ```
 
 Source: [How to delete a remote tag?](http://stackoverflow.com/questions/5480258/how-to-delete-a-remote-tag)
+
+## Create tag (local + remote)
+
+```sh
+git tag -a <tagname> -m "<tagname>"
+git push origin <tagname>
+```
