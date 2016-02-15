@@ -23,7 +23,7 @@ Source: [Git pull from Git-scm.com](http://git-scm.com/docs/git-pull)
 ## Remove remote tag
 
 ```sh
-git push --delete origin tagname
+git push --delete origin <tagname>
 ```
 
 Source: [How to delete a remote tag?](http://stackoverflow.com/questions/5480258/how-to-delete-a-remote-tag)
